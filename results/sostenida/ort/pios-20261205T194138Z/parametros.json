@@ -1,0 +1,49 @@
+{
+  "modelo": "/home/edgelab/edgeLab/lab/artifacts/yolo26n.onnx",
+  "fases": [
+    [
+      "reposo",
+      2.0
+    ],
+    [
+      "normal",
+      30.0
+    ],
+    [
+      "enfriamiento",
+      10.0
+    ],
+    [
+      "cuatro",
+      30.0
+    ]
+  ],
+  "intervalo_s": 1.0,
+  "inicio": "20261205T194138Z",
+  "escalonar_ms": 0.0,
+  "equipo": "pios",
+  "salud_inicial": {
+    "timestamp": "2026-12-05T19:41:38.217Z",
+    "architecture": "aarch64",
+    "mem_total_bytes": 8453963776,
+    "mem_available_bytes": 8122253312,
+    "load_1m": 0.0,
+    "load_5m": 0.64599609375,
+    "load_15m": 4.4619140625,
+    "temperature_c": 52.1,
+    "cpu_freq_mhz": 1700.0,
+    "governor": "ondemand",
+    "throttled_raw": "0xe0000",
+    "throttled": {
+      "under_voltage_now": false,
+      "freq_capped_now": false,
+      "throttled_now": false,
+      "soft_temp_limit_now": false,
+      "under_voltage_since_boot": false,
+      "freq_capped_since_boot": true,
+      "throttled_since_boot": true,
+      "soft_temp_limit_since_boot": true
+    },
+    "boot_time": "2026-11-29T01:56:29.000Z"
+  }
+}

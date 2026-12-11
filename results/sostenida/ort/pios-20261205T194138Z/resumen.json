@@ -1,0 +1,198 @@
+{
+  "salud_final": {
+    "timestamp": "2026-12-05T20:53:40.263Z",
+    "architecture": "aarch64",
+    "mem_total_bytes": 8453963776,
+    "mem_available_bytes": 8036646912,
+    "load_1m": 4.1328125,
+    "load_5m": 4.07568359375,
+    "load_15m": 3.84375,
+    "temperature_c": 79.6,
+    "cpu_freq_mhz": 2400.0,
+    "governor": "ondemand",
+    "throttled_raw": "0xe0000",
+    "throttled": {
+      "under_voltage_now": false,
+      "freq_capped_now": false,
+      "throttled_now": false,
+      "soft_temp_limit_now": false,
+      "under_voltage_since_boot": false,
+      "freq_capped_since_boot": true,
+      "throttled_since_boot": true,
+      "soft_temp_limit_since_boot": true
+    },
+    "boot_time": "2026-11-29T01:56:29.000Z"
+  },
+  "fases": {
+    "reposo": {
+      "ventanas": [
+        {
+          "desde_min": 0.0,
+          "inferencias": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "temperatura_max_c": 54.3,
+          "frecuencia_min_mhz": 1500.0,
+          "reloj_real_min_mhz": 1500.0,
+          "freno": true
+        }
+      ],
+      "freno_en_la_fase": true
+    },
+    "normal": {
+      "ventanas": [
+        {
+          "desde_min": 0.0,
+          "inferencias": 2309,
+          "p50_ms": 129.4,
+          "p95_ms": 134.84,
+          "temperatura_max_c": 80.7,
+          "frecuencia_min_mhz": 1500.0,
+          "reloj_real_min_mhz": 1500.0,
+          "freno": true
+        },
+        {
+          "desde_min": 5.0,
+          "inferencias": 2283,
+          "p50_ms": 130.84,
+          "p95_ms": 136.2,
+          "temperatura_max_c": 84.0,
+          "frecuencia_min_mhz": 2400.0,
+          "reloj_real_min_mhz": 1500.0,
+          "freno": true
+        },
+        {
+          "desde_min": 10.0,
+          "inferencias": 2233,
+          "p50_ms": 133.42,
+          "p95_ms": 139.98,
+          "temperatura_max_c": 85.1,
+          "frecuencia_min_mhz": 2400.0,
+          "reloj_real_min_mhz": 1500.0,
+          "freno": true
+        },
+        {
+          "desde_min": 15.0,
+          "inferencias": 2214,
+          "p50_ms": 134.05,
+          "p95_ms": 144.81,
+          "temperatura_max_c": 85.1,
+          "frecuencia_min_mhz": 2400.0,
+          "reloj_real_min_mhz": 1500.0,
+          "freno": true
+        },
+        {
+          "desde_min": 20.0,
+          "inferencias": 2207,
+          "p50_ms": 134.24,
+          "p95_ms": 148.1,
+          "temperatura_max_c": 85.6,
+          "frecuencia_min_mhz": 2400.0,
+          "reloj_real_min_mhz": 1500.0,
+          "freno": true
+        },
+        {
+          "desde_min": 25.0,
+          "inferencias": 2193,
+          "p50_ms": 135.07,
+          "p95_ms": 148.72,
+          "temperatura_max_c": 85.1,
+          "frecuencia_min_mhz": 2400.0,
+          "reloj_real_min_mhz": 1500.0,
+          "freno": true
+        }
+      ],
+      "freno_en_la_fase": true
+    },
+    "enfriamiento": {
+      "ventanas": [
+        {
+          "desde_min": 0.0,
+          "inferencias": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "temperatura_max_c": 81.2,
+          "frecuencia_min_mhz": 1500.0,
+          "reloj_real_min_mhz": 1500.0,
+          "freno": true
+        },
+        {
+          "desde_min": 5.0,
+          "inferencias": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "temperatura_max_c": 57.6,
+          "frecuencia_min_mhz": 1500.0,
+          "reloj_real_min_mhz": 1500.0,
+          "freno": true
+        }
+      ],
+      "freno_en_la_fase": true
+    },
+    "cuatro": {
+      "ventanas": [
+        {
+          "desde_min": 0.0,
+          "inferencias": 2031,
+          "p50_ms": 588.15,
+          "p95_ms": 604.52,
+          "temperatura_max_c": 78.5,
+          "frecuencia_min_mhz": 1500.0,
+          "reloj_real_min_mhz": 1500.0,
+          "freno": true
+        },
+        {
+          "desde_min": 5.0,
+          "inferencias": 2032,
+          "p50_ms": 589.43,
+          "p95_ms": 603.98,
+          "temperatura_max_c": 81.2,
+          "frecuencia_min_mhz": 2400.0,
+          "reloj_real_min_mhz": 2400.0,
+          "freno": true
+        },
+        {
+          "desde_min": 10.0,
+          "inferencias": 2032,
+          "p50_ms": 589.5,
+          "p95_ms": 604.06,
+          "temperatura_max_c": 82.9,
+          "frecuencia_min_mhz": 2400.0,
+          "reloj_real_min_mhz": 2311.0,
+          "freno": true
+        },
+        {
+          "desde_min": 15.0,
+          "inferencias": 2029,
+          "p50_ms": 590.14,
+          "p95_ms": 605.03,
+          "temperatura_max_c": 83.4,
+          "frecuencia_min_mhz": 2400.0,
+          "reloj_real_min_mhz": 2256.0,
+          "freno": true
+        },
+        {
+          "desde_min": 20.0,
+          "inferencias": 2025,
+          "p50_ms": 591.12,
+          "p95_ms": 605.31,
+          "temperatura_max_c": 84.0,
+          "frecuencia_min_mhz": 2400.0,
+          "reloj_real_min_mhz": 2201.0,
+          "freno": true
+        },
+        {
+          "desde_min": 25.0,
+          "inferencias": 2025,
+          "p50_ms": 592.35,
+          "p95_ms": 605.07,
+          "temperatura_max_c": 84.0,
+          "frecuencia_min_mhz": 2400.0,
+          "reloj_real_min_mhz": 2256.0,
+          "freno": true
+        }
+      ],
+      "freno_en_la_fase": true
+    }
+  }
+}

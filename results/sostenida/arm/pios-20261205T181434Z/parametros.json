@@ -1,0 +1,49 @@
+{
+  "modelo": "arm",
+  "fases": [
+    [
+      "reposo",
+      2.0
+    ],
+    [
+      "normal",
+      30.0
+    ],
+    [
+      "enfriamiento",
+      10.0
+    ],
+    [
+      "cuatro",
+      30.0
+    ]
+  ],
+  "intervalo_s": 1.0,
+  "inicio": "20261205T181434Z",
+  "escalonar_ms": 0.0,
+  "equipo": "pios",
+  "salud_inicial": {
+    "timestamp": "2026-12-05T18:14:34.896Z",
+    "architecture": "aarch64",
+    "mem_total_bytes": 8453963776,
+    "mem_available_bytes": 8137441280,
+    "load_1m": 0.1611328125,
+    "load_5m": 0.5966796875,
+    "load_15m": 0.52197265625,
+    "temperature_c": 52.7,
+    "cpu_freq_mhz": 2400.0,
+    "governor": "ondemand",
+    "throttled_raw": "0x0",
+    "throttled": {
+      "under_voltage_now": false,
+      "freq_capped_now": false,
+      "throttled_now": false,
+      "soft_temp_limit_now": false,
+      "under_voltage_since_boot": false,
+      "freq_capped_since_boot": false,
+      "throttled_since_boot": false,
+      "soft_temp_limit_since_boot": false
+    },
+    "boot_time": "2026-11-29T01:56:29.000Z"
+  }
+}

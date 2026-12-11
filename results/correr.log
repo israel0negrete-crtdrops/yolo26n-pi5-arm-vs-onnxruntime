@@ -1,0 +1,23 @@
+2026-12-05T12:02:19-06:00 inicio, 49.9 °C, throttled=0x0
+onnxruntime 1.30.0 numpy 2.5.3
+2026-12-05T12:02:19-06:00 enfriado a 52.7 °C
+{"runtime": "ort", "etiqueta": "r1a", "n": 500, "calentamiento": 20, "media": 126.78, "p50": 125.68, "p95": 132.92, "p99": 155.09, "max": 191.46, "min": 124.68, "antes": {"temp": "temp=51.6'C", "throttled": "throttled=0x0", "arm_clock": "frequency(0)=2400027136"}, "despues": {"temp": "temp=70.3'C", "throttled": "throttled=0x0", "arm_clock": "frequency(0)=2400027136"}}
+2026-12-05T12:05:37-06:00 enfriado a 51.6 °C
+{"runtime": "arm", "etiqueta": "r1a", "n": 500, "calentamiento": 20, "media": 37.45, "p50": 37.43, "p95": 37.56, "p99": 37.84, "max": 38.24, "min": 37.29, "antes": {"temp": "temp=53.2'C", "throttled": "throttled=0x0", "arm_clock": "frequency(0)=2400030464"}, "despues": {"temp": "temp=67.5'C", "throttled": "throttled=0x0", "arm_clock": "frequency(0)=2400023808"}}
+2026-12-05T12:07:57-06:00 enfriado a 51.6 °C
+{"runtime": "ort", "etiqueta": "r1b", "n": 500, "calentamiento": 20, "media": 124.91, "p50": 124.27, "p95": 127.61, "p99": 133.7, "max": 137.66, "min": 123.5, "antes": {"temp": "temp=53.8'C", "throttled": "throttled=0x0", "arm_clock": "frequency(0)=2400030464"}, "despues": {"temp": "temp=71.9'C", "throttled": "throttled=0x0", "arm_clock": "frequency(0)=2400033792"}}
+2026-12-05T12:12:14-06:00 enfriado a 49.9 °C
+{"runtime": "arm", "etiqueta": "r1b", "n": 500, "calentamiento": 20, "media": 37.31, "p50": 37.29, "p95": 37.42, "p99": 37.78, "max": 42.31, "min": 37.16, "antes": {"temp": "temp=53.2'C", "throttled": "throttled=0x0", "arm_clock": "frequency(0)=2400033792"}, "despues": {"temp": "temp=68.1'C", "throttled": "throttled=0x0", "arm_clock": "frequency(0)=2400033792"}}
+2026-12-05T12:14:34-06:00 enfriado a 51.6 °C
+12:14:34 fase reposo: 2 min, 0 proceso(s)
+12:16:35 fase normal: 30 min, 1 proceso(s)
+12:46:36 fase enfriamiento: 10 min, 0 proceso(s)
+12:56:36 fase cuatro: 30 min, 4 proceso(s)
+listo: sostenida/arm/pios-20261205T181434Z
+2026-12-05T13:41:38-06:00 enfriado a 52.7 °C
+13:41:38 fase reposo: 2 min, 0 proceso(s)
+13:43:38 fase normal: 30 min, 1 proceso(s)
+14:13:38 fase enfriamiento: 10 min, 0 proceso(s)
+14:23:39 fase cuatro: 30 min, 4 proceso(s)
+listo: sostenida/ort/pios-20261205T194138Z
+2026-12-05T14:53:40-06:00 fin, 79.6 °C, throttled=0xe0000

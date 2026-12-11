@@ -1,0 +1,22 @@
+{
+ "runtime": "ort",
+ "etiqueta": "r1a",
+ "n": 500,
+ "calentamiento": 20,
+ "media": 126.77929975814186,
+ "p50": 125.6844480521977,
+ "p95": 132.9174444603268,
+ "p99": 155.09290271787904,
+ "max": 191.45640404894948,
+ "min": 124.67747204937041,
+ "antes": {
+  "temp": "temp=51.6'C",
+  "throttled": "throttled=0x0",
+  "arm_clock": "frequency(0)=2400027136"
+ },
+ "despues": {
+  "temp": "temp=70.3'C",
+  "throttled": "throttled=0x0",
+  "arm_clock": "frequency(0)=2400027136"
+ }
+}

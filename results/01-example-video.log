@@ -1,0 +1,67 @@
+mkdir -p "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/downloads/runtime/yolo26-raspberry-pi-5-v0.1.0"
+Downloading runtime release asset: arm-yolo26n-0.1.0-rpi5-trixie-arm64.tar.gz
+mv "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/downloads/runtime/yolo26-raspberry-pi-5-v0.1.0/arm-yolo26n-0.1.0-rpi5-trixie-arm64.tar.gz.tmp" "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/downloads/runtime/yolo26-raspberry-pi-5-v0.1.0/arm-yolo26n-0.1.0-rpi5-trixie-arm64.tar.gz"
+mkdir -p "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/downloads/runtime/yolo26-raspberry-pi-5-v0.1.0"
+Downloading runtime release asset: arm-yolo26n-0.1.0-rpi5-trixie-arm64.tar.gz.sha256
+mv "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/downloads/runtime/yolo26-raspberry-pi-5-v0.1.0/arm-yolo26n-0.1.0-rpi5-trixie-arm64.tar.gz.sha256.tmp" "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/downloads/runtime/yolo26-raspberry-pi-5-v0.1.0/arm-yolo26n-0.1.0-rpi5-trixie-arm64.tar.gz.sha256"
+arm-yolo26n-0.1.0-rpi5-trixie-arm64.tar.gz: OK
+PYTHONPATH="/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/src" "python3" -m converter.export_yolo26n \
+  --checkpoint "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/downloads/checkpoints/yolo26n.pt" --resolution "640" --output-dir "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/dist/models/yolo26n-640"
+"python3" -m venv --system-site-packages "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/examples/.venv"
+PIP_CONFIG_FILE=/dev/null "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/examples/.venv/bin/python" -m pip install --require-hashes \
+  --requirement requirements-build.txt --requirement requirements.txt
+Collecting setuptools==80.9.0 (from -r requirements-build.txt (line 9))
+  Downloading setuptools-80.9.0-py3-none-any.whl (1.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 8.3 MB/s eta 0:00:00
+Collecting numpy==2.2.4 (from -r requirements.txt (line 7))
+  Downloading numpy-2.2.4-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (14.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.1/14.1 MB 9.6 MB/s eta 0:00:00
+Collecting opencv-python-headless==5.0.0.93 (from -r requirements.txt (line 66))
+  Downloading opencv_python_headless-5.0.0.93-cp37-abi3-manylinux_2_28_aarch64.whl (39.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 39.6/39.6 MB 9.8 MB/s eta 0:00:00
+Installing collected packages: setuptools, numpy, opencv-python-headless
+
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+types-seaborn 0.13.2 requires matplotlib>=3.8; python_version >= "3.9", which is not installed.
+types-seaborn 0.13.2 requires pandas-stubs, which is not installed.
+Successfully installed numpy-2.2.4 opencv-python-headless-5.0.0.93 setuptools-80.9.0
+PIP_CONFIG_FILE=/dev/null "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/examples/.venv/bin/python" -m pip install \
+  --no-deps --no-build-isolation "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5"
+Processing /home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: arm-yolo26n
+  Building wheel for arm-yolo26n (pyproject.toml): started
+  Building wheel for arm-yolo26n (pyproject.toml): finished with status 'done'
+  Created wheel for arm-yolo26n: filename=arm_yolo26n-0.1.0-py3-none-any.whl size=15590 sha256=a939b04d8b14207d173311a1322e33996f5c49470d7a537fcd96a062a368c2fe
+  Stored in directory: /home/edgelab/.cache/pip/wheels/45/02/4b/34097993c799da4e7d4ba27fc0f9b11d8037bc62567d0d1b47
+Successfully built arm-yolo26n
+Installing collected packages: arm-yolo26n
+Successfully installed arm-yolo26n-0.1.0
+Examples ready:
+  runtime: /home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/dist/runtime/lib/libarm-yolo26n.so.0
+  model: /home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/dist/models/yolo26n-640
+  environment: /home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/examples/.venv
+mkdir -p "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/downloads/media"
+curl --fail --location --show-error "https://raw.githubusercontent.com/google-ai-edge/mediapipe/0ad5a71bcdff3d756dc5b07f93765aaeb4152538/mediapipe/examples/desktop/object_detection/test_video.mp4" --output "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/downloads/media/test-video.mp4.tmp"
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0 57 4265k   57 2447k    0     0  3188k      0  0:00:01 --:--:--  0:00:01 3187k100 4265k  100 4265k    0     0  4609k      0 --:--:-- --:--:-- --:--:-- 4606k
+echo "710831289c00251c86eafb0b0d11cf6190fda02f95bcfaa5037511eabb5c9de8  /home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/downloads/media/test-video.mp4.tmp" | sha256sum --check
+/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/downloads/media/test-video.mp4.tmp: OK
+mv "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/downloads/media/test-video.mp4.tmp" "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/downloads/media/test-video.mp4"
+"/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/examples/.venv/bin/python" -m examples.video.detect \
+  --runtime "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/dist/runtime/lib/libarm-yolo26n.so.0" --model "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/dist/models/yolo26n-640" --video "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/downloads/media/test-video.mp4" \
+  --output "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/examples/video/output/detections.json" --frames 200
+Detection performance:
+  throughput: 24.36 FPS
+  detection time: 41.05 ms/frame
+  frames: 200
+  mean timing: preprocess 1.14 ms, inference 39.04 ms, postprocess 0.84 ms
+  video decode and resize: 1965.36 ms total
+"/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/examples/.venv/bin/python" -m examples.video.render \
+  --video "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/downloads/media/test-video.mp4" --detections "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/examples/video/output/detections.json" --output "/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/examples/video/output/rendered.mp4"
+frames=200 decode_mean_ms=3.48 render_mean_ms=82.17 encode_mean_ms=21.19 output=/home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/examples/video/output/rendered.mp4
+Video example complete:
+  detections: /home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/examples/video/output/detections.json
+  rendered video: /home/edgelab/arm-yolo26/repo/yolo26-raspberry-pi-5/examples/video/output/rendered.mp4

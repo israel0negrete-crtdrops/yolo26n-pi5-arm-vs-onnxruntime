@@ -1,0 +1,110 @@
+{
+ "umbral_confianza": 0.25,
+ "iou_nms_arm": 0.45,
+ "iou_para_emparejar": 0.5,
+ "detecciones_ort": 59,
+ "detecciones_arm": 58,
+ "emparejadas": 56,
+ "iou_medio": 0.9630128741264343,
+ "iou_min": 0.7415347099304199,
+ "dif_confianza_media": 0.04504793509840965,
+ "dif_confianza_max": 0.21947067975997925,
+ "por_imagen": [
+  {
+   "imagen": "000000000139.jpg",
+   "ort": 12,
+   "arm": 13,
+   "pares": 11,
+   "solo_ort": 1,
+   "solo_arm": 2
+  },
+  {
+   "imagen": "000000000285.jpg",
+   "ort": 1,
+   "arm": 1,
+   "pares": 1,
+   "solo_ort": 0,
+   "solo_arm": 0
+  },
+  {
+   "imagen": "000000000632.jpg",
+   "ort": 5,
+   "arm": 4,
+   "pares": 4,
+   "solo_ort": 1,
+   "solo_arm": 0
+  },
+  {
+   "imagen": "000000000724.jpg",
+   "ort": 2,
+   "arm": 2,
+   "pares": 2,
+   "solo_ort": 0,
+   "solo_arm": 0
+  },
+  {
+   "imagen": "000000000776.jpg",
+   "ort": 2,
+   "arm": 2,
+   "pares": 2,
+   "solo_ort": 0,
+   "solo_arm": 0
+  },
+  {
+   "imagen": "000000000785.jpg",
+   "ort": 2,
+   "arm": 2,
+   "pares": 2,
+   "solo_ort": 0,
+   "solo_arm": 0
+  },
+  {
+   "imagen": "000000000802.jpg",
+   "ort": 2,
+   "arm": 2,
+   "pares": 2,
+   "solo_ort": 0,
+   "solo_arm": 0
+  },
+  {
+   "imagen": "000000000872.jpg",
+   "ort": 3,
+   "arm": 3,
+   "pares": 3,
+   "solo_ort": 0,
+   "solo_arm": 0
+  },
+  {
+   "imagen": "000000000885.jpg",
+   "ort": 6,
+   "arm": 5,
+   "pares": 5,
+   "solo_ort": 1,
+   "solo_arm": 0
+  },
+  {
+   "imagen": "000000001000.jpg",
+   "ort": 13,
+   "arm": 13,
+   "pares": 13,
+   "solo_ort": 0,
+   "solo_arm": 0
+  },
+  {
+   "imagen": "000000001268.jpg",
+   "ort": 7,
+   "arm": 7,
+   "pares": 7,
+   "solo_ort": 0,
+   "solo_arm": 0
+  },
+  {
+   "imagen": "000000039769.jpg",
+   "ort": 4,
+   "arm": 4,
+   "pares": 4,
+   "solo_ort": 0,
+   "solo_arm": 0
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "runtime": "arm",
+ "etiqueta": "r1a",
+ "n": 500,
+ "calentamiento": 20,
+ "media": 37.447317531798035,
+ "p50": 37.43476595263928,
+ "p95": 37.55602657911368,
+ "p99": 37.844253688817844,
+ "max": 38.24395500123501,
+ "min": 37.287182989530265,
+ "antes": {
+  "temp": "temp=53.2'C",
+  "throttled": "throttled=0x0",
+  "arm_clock": "frequency(0)=2400030464"
+ },
+ "despues": {
+  "temp": "temp=67.5'C",
+  "throttled": "throttled=0x0",
+  "arm_clock": "frequency(0)=2400023808"
+ }
+}
