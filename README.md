@@ -123,8 +123,8 @@ results/
   correr.log                       the run log (times are UTC-6)
   01-example-video.log             output of the Arm repo's `make example-video`
   tabla_sostenida.txt              5-minute windows of both sustained runs
-  sostenida/arm/pios-20261205T181434Z/   sustained run, Arm runtime
-  sostenida/ort/pios-20261205T194138Z/   sustained run, ONNX Runtime
+  sostenida/arm/lab-pi5-20261205T181434Z/   sustained run, Arm runtime
+  sostenida/ort/lab-pi5-20261205T194138Z/   sustained run, ONNX Runtime
     inferencias.csv   t (Unix time), fase, proceso, ms: every inference
     telemetria.csv    about one row per second, no header:
                       t, fase, temperatura_c, frecuencia_mhz, throttled, reloj_real_mhz
@@ -135,7 +135,7 @@ SHA256SUMS            checksums of every file under results/ and scripts/
 ```
 
 Notes on these files:
-- `pios` is the board's host name.
+- `lab-pi5` is the board's host name.
 - In `telemetria.csv`, `frecuencia_mhz` is what the OS reports. `reloj_real_mhz` is `vcgencmd measure_clock arm`, which is the one that shows the throttling.
 - `throttled` is the raw `vcgencmd get_throttled` value.
   - The low bits are the current state: 0x8 soft temperature limit active, 0x2 ARM frequency capped, 0x4 throttled.
@@ -172,3 +172,7 @@ These are not included because they are large or can be rebuilt:
 ## License
 
 The scripts and the data in this repository are under the MIT License (see `LICENSE`). The Arm runtime is not included and keeps its own license.
+
+## Change of December 27, 2026
+
+The lab hostname and the home directory of the lab user were replaced with generic ones (`lab-pi5`, `/home/lab`) in the logs, the parameter files and the folder names, and `SHA256SUMS` was regenerated for the four files that changed. No measurement was touched.

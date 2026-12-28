@@ -13,11 +13,11 @@ onnxruntime 1.30.0 numpy 2.5.3
 12:16:35 fase normal: 30 min, 1 proceso(s)
 12:46:36 fase enfriamiento: 10 min, 0 proceso(s)
 12:56:36 fase cuatro: 30 min, 4 proceso(s)
-listo: sostenida/arm/pios-20261205T181434Z
+listo: sostenida/arm/lab-pi5-20261205T181434Z
 2026-12-05T13:41:38-06:00 enfriado a 52.7 °C
 13:41:38 fase reposo: 2 min, 0 proceso(s)
 13:43:38 fase normal: 30 min, 1 proceso(s)
 14:13:38 fase enfriamiento: 10 min, 0 proceso(s)
 14:23:39 fase cuatro: 30 min, 4 proceso(s)
-listo: sostenida/ort/pios-20261205T194138Z
+listo: sostenida/ort/lab-pi5-20261205T194138Z
 2026-12-05T14:53:40-06:00 fin, 79.6 °C, throttled=0xe0000
